@@ -7,11 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-I am a 3rd year computer science PhD student at the Courant Institute of Mathematical Sciences, New York University, advised by [Joseph Tassarotti](https://cs.nyu.edu/~jt4767/). I am broadly interested in formal methods. Lately, I have been working at the intersection of programming languages and formal verification for security properties.
+I am a 4th year computer science PhD student at the Courant Institute of Mathematical Sciences, New York University, advised by [Joseph Tassarotti](https://cs.nyu.edu/~jt4767/). I am broadly interested in formal methods. Lately, I have been working at the intersection of programming languages and formal verification in the security and systems domains.
 
-In the past I have worked with [Thomas Wies](https://cs.nyu.edu/~wies/) and [Eric Koskinen](https://www.erickoskinen.com/#/) on developing an abstract-interpretation analysis for verifying certain temporal properties of recursive, higher-order programs.
+I am also currently working with [KC Sivaramakrishnan](https://kcsrk.info/) on formally verifying the FIDES fine-grained compartmentalisation scheme. As a part of this project, I have been working on capability machines and multi-language security.
 
-During a remote internship at TIFR, with [Shibashis Guha](https://www.tifr.res.in/shibashis.guha/), I also worked on developing statistical-model-checking techniques to estimate certain LTL objectives for discrete- and continuous-time markov decision processes.
+I also collaborate with [Shibashis Guha](https://www.tifr.res.in/shibashis.guha/) and [Piyush Srivastava](https://www.tifr.res.in/~piyush.srivastava/) to develop statistical-model-checking techniques to estimate certain LTL objectives for discrete- and continuous-time markov decision processes.
+
+I have also worked with [Thomas Wies](https://cs.nyu.edu/~wies/) and [Eric Koskinen](https://www.erickoskinen.com/#/) on developing an abstract-interpretation analysis for verifying certain temporal properties of recursive, higher-order programs.
+
 <br><br>
 
 {% assign has_preprints = false %}
